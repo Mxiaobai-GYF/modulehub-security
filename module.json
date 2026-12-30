@@ -1,0 +1,8 @@
+{
+  "id": "security",
+  "name": "Security 安全",
+  "version": "1.0.0",
+  "entry": "index.jsx",
+  "permissions": ["storage.read", "storage.write", "events.emit", "logs.read"],
+  "storageKeys": ["security.privacy", "security.reports", "security.policy"]
+}
